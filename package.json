@@ -1,0 +1,12 @@
+{
+  "name": "diaspora-chat-hub",
+  "version": "1.0.0",
+  "description": "Diaspora Chat Live Web & API Hub",
+  "main": "hub.js",
+  "scripts": {
+    "start": "node hub.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
